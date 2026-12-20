@@ -1,0 +1,8 @@
+User-agent: *
+Allow: /
+Disallow: /license
+
+User-agent: Googlebot-Image
+Allow: /
+
+Sitemap: https://ouyangjianping99-collab.github.io/photos/image-sitemap.xml
